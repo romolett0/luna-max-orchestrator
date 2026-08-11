@@ -1,0 +1,4 @@
+interface:
+  display_name: "Luna Max Orchestrator"
+  short_description: "Top-level Luna workers coordinated by Sol"
+  default_prompt: "Use $luna-max-orchestrator to split this task into isolated Luna Max worker threads and verify every result."
